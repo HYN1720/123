@@ -1,0 +1,78 @@
+﻿<!-- gallery.html (Thư viện ảnh - Gallery) -->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thư viện ảnh</title>
+    <meta name="description" content="Thư viện ảnh kỷ niệm lớp học.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- AOS Animation -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Lightbox CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#F8FAFC] font-poppins text-[#1E293B]">
+    <!-- Header (Same as index.html) -->
+    <header class="sticky top-0 bg-white shadow-md z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-playfair text-[#6366F1]">Thanh Xuân</a>
+            <div class="hidden md:flex space-x-6">
+                <a href="index.html" class="hover:text-[#EC4899]">Trang chủ</a>
+                <a href="gallery.html" class="hover:text-[#EC4899]">Thư viện ảnh</a>
+                <a href="members.html" class="hover:text-[#EC4899]">Lớp học</a>
+                <a href="messages.html" class="hover:text-[#EC4899]">Lưu bút</a>
+                <a href="timeline.html" class="hover:text-[#EC4899]">Timeline</a>
+                <a href="videos.html" class="hover:text-[#EC4899]">Video</a>
+            </div>
+            <div class="md:hidden">
+                <button id="menu-toggle" class="text-[#6366F1]"><i class="fas fa-bars fa-2x"></i></button>
+            </div>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-md">
+            <a href="index.html" class="block px-4 py-2 hover:bg-gray-100">Trang chủ</a>
+            <a href="gallery.html" class="block px-4 py-2 hover:bg-gray-100">Thư viện ảnh</a>
+            <a href="members.html" class="block px-4 py-2 hover:bg-gray-100">Lớp học</a>
+            <a href="messages.html" class="block px-4 py-2 hover:bg-gray-100">Lưu bút</a>
+            <a href="timeline.html" class="block px-4 py-2 hover:bg-gray-100">Timeline</a>
+            <a href="videos.html" class="block px-4 py-2 hover:bg-gray-100">Video</a>
+        </div>
+    </header>
+
+    <!-- Gallery Section -->
+    <section class="container mx-auto py-16">
+        <h1 class="text-4xl font-playfair text-center mb-8" data-aos="fade-up">Thư viện ảnh</h1>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 masonry">
+            <a href="images/gallery1.jpg" data-lightbox="gallery" data-aos="fade-up"><img src="images/gallery1.jpg" alt="Ảnh 1" class="w-full h-auto rounded hover:scale-105 transition"></a>
+            <a href="images/gallery2.jpg" data-lightbox="gallery" data-aos="fade-up" data-aos-delay="100"><img src="images/gallery2.jpg" alt="Ảnh 2" class="w-full h-auto rounded hover:scale-105 transition"></a>
+            <a href="images/gallery3.jpg" data-lightbox="gallery" data-aos="fade-up" data-aos-delay="200"><img src="images/gallery3.jpg" alt="Ảnh 3" class="w-full h-auto rounded hover:scale-105 transition"></a>
+            <!-- Thêm thêm ảnh placeholder nếu cần -->
+        </div>
+    </section>
+
+    <!-- Footer (Same as index.html) -->
+    <footer class="bg-[#1E293B] text-white py-8">
+        <div class="container mx-auto text-center">
+            <p>Thanh xuân không quay lại, nhưng kỷ niệm sẽ luôn còn.</p>
+            <p>Lớp 12A1 - Năm học 2023-2024</p>
+            <div class="mt-4 space-x-4">
+                <a href="#" class="hover:text-[#EC4899]"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="hover:text-[#EC4899]"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script>AOS.init();</script>
+</body>
+</html>

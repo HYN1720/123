@@ -1,0 +1,45 @@
+﻿<!-- members.html (Danh sách lớp - Class Members) -->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danh sách lớp</title>
+    <meta name="description" content="Danh sách thành viên lớp học.">
+    <!-- Google Fonts, FontAwesome, Tailwind, AOS (Same as above) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-[#F8FAFC] font-poppins text-[#1E293B]">
+    <!-- Header (Same) -->
+    <header class="sticky top-0 bg-white shadow-md z-50">
+        <!-- ... (identical to above) -->
+    </header>
+
+    <!-- Members Section -->
+    <section class="container mx-auto py-16">
+        <h1 class="text-4xl font-playfair text-center mb-8" data-aos="fade-up">Danh sách lớp</h1>
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:scale-105 transition" data-aos="fade-up">
+                <img src="images/avatar1.jpg" alt="Avatar" class="w-24 h-24 rounded-full mx-auto mb-4">
+                <h2 class="text-xl font-bold text-center">Nguyễn Văn A</h2>
+                <p class="text-center text-gray-600">Biệt danh: A</p>
+                <p class="text-center italic">"Quote hay."</p>
+            </div>
+            <!-- Thêm thêm card tương tự cho các thành viên khác -->
+        </div>
+    </section>
+
+    <!-- Footer (Same) -->
+    <footer class="bg-[#1E293B] text-white py-8">
+        <!-- ... -->
+    </footer>
+
+    <script src="script.js"></script>
+    <script>AOS.init();</script>
+</body>
+</html>
